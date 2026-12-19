@@ -15,7 +15,7 @@ gene_data$gender <- as.factor(gene_data$gender)
 anova_two_way <- aov(weighted_expression ~ tissue_id * gender, data = gene_data)
 summary(anova_two_way)
 
-# ANOVA 2 WAY START OF I
+# ANOVA 2 WAY START OF IT
 library(dplyr)
 
 target_gene <- "CXCL14"
