@@ -1,3 +1,6 @@
+library(dplyr)
+library(stringr)
+
 combined_data <- left_join(all_expr, all_patient_data, by = c("sample_id", "tissue_id"))
 View(combined_data)
 
@@ -15,7 +18,6 @@ unique(combined_data$gender)
 combined_data <- combined_data %>%
   mutate(age = if_else(is.na(age), "UNKNOWN", age))
 
-library(dplyr)
 
 combined_data <- combined_data %>%
   mutate(disease = case_when(
@@ -28,7 +30,7 @@ combined_data <- combined_data %>%
 unique(combined_data$disease)
 
 
-library(dplyr)
+
 
 combined_data <- combined_data %>%
   mutate(disease_id = case_when(
@@ -69,14 +71,6 @@ unique(combined_data$disease_id)
 t
 
 
-library(dplyr)
-
-
-library(dplyr)
-
-library(dplyr)
-
-
 expected_tissue_ids <- list(
   "lung cancer" = c("lung"),
   "kidney cancer" = c("kidney"),
@@ -112,10 +106,6 @@ View(sample_type_none)
 
 combined_data <- combined_data %>%
   mutate(broad_cell_type = cell_type_broad)
-
-
-library(dplyr)
-library(stringr)
 
 
 
