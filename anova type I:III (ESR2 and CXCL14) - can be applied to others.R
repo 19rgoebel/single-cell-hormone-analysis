@@ -45,8 +45,7 @@ summary(anova_two_way)
 
 library(dplyr)
 library(tidyr)
-if (!requireNamespace("car", quietly = TRUE)) install.packages("car")
-library(car)
+
 
 wc <- combined_data %>%
   filter(
