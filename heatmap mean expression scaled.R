@@ -57,9 +57,6 @@ ggplot(heat_long, aes(x = tg, y = gene, fill = avg_expr)) +
     panel.grid = element_blank()
   )
 
-
-library(dplyr)
-library(tidyr)
 library(pheatmap)
 library(RColorBrewer)
 library(matrixStats)
